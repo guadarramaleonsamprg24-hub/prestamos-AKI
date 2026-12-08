@@ -1,0 +1,17 @@
+PRÉSTAMOS AKI 3.1 — LEER ANTES DE INSTALAR
+
+1. Descomprime este ZIP.
+2. Dentro encontrarás UNA carpeta llamada Prestamos_AKI.
+3. Copia esa carpeta a C:\\xampp\\htdocs\\
+4. La ruta final debe ser C:\\xampp\\htdocs\\Prestamos_AKI\\index.php
+5. No la copies dentro de otra carpeta Prestamos_AKI. Si Windows pregunta combinar o reemplazar, haz una copia de seguridad de la carpeta anterior y luego reemplázala con esta.
+6. No borres ni recrees tu base de datos. Consulta Prestamos_AKI/LEEME_PRIMERO.txt antes de ejecutar SQL.
+7. Inicia Apache y MySQL, abre http://localhost/Prestamos_AKI/ y presiona Ctrl+F5.
+
+La imagen nueva del samurái está integrada como aki-guia.png y se muestra en la portada, el menú y el asistente.
+\nEl bot AKI usa la nueva imagen samurái y dragón en aki-guia.webp.\n
+
+AKI 4.0: consulta Prestamos_AKI/LEEME_PRIMERO.txt y ejecuta una sola vez sql/presdragon_v2_aki.sql para activar los módulos PRESDRAGON V2.0.
+
+
+PRESTAMOS AKI 4.1.1: corrección del aviso de inactividad. Consulta Prestamos_AKI/LEEME_PRIMERO.txt. No requiere migración SQL.

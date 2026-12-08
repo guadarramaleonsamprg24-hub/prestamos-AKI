@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@600;700;800&display=swap');
+:root{--noche:#08090e;--panel:#11131b;--panel2:#191b25;--rojo:#e50920;--rojo2:#a90017;--rosa:#ff9aaa;--papel:#f5f1ef;--tinta:#f4f1ef;--muted:#b7b3b5;--borde:#37303a;--sombra:0 15px 38px #0009}
+*{box-sizing:border-box}body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:var(--tinta);background:radial-gradient(ellipse at 82% 4%,#4b0712 0,transparent 29rem),linear-gradient(135deg,#08090e,#14131a 55%,#09090d);min-height:100vh}a{color:#ff6575;font-weight:600;text-decoration:none}a:hover{color:#fff;text-decoration:underline}.barra{background:#08090ef2;color:white;padding:13px clamp(14px,4vw,48px);display:flex;align-items:center;gap:24px;flex-wrap:wrap;box-shadow:0 5px 22px #0009;border-bottom:2px solid var(--rojo)}.marca{display:flex;gap:11px;align-items:center;color:white;text-decoration:none;min-width:190px}.marca:hover{color:white;text-decoration:none}.marca-icono{width:45px;height:45px;display:grid;place-items:center;background:linear-gradient(145deg,#ff263c,#850014);border:1px solid #ff8791;border-radius:50%;font-family:'Noto Serif JP',serif;font-size:25px;color:white;box-shadow:0 0 18px #e5092055}.marca strong{display:block;letter-spacing:2px;font-size:15px}.marca small{display:block;font-size:9px;letter-spacing:1.3px;color:#ffabb5;margin-top:3px}.enlaces{display:flex;align-items:center;gap:5px;flex:1;flex-wrap:wrap}.enlaces a,.sesion a{color:#eee;padding:9px 10px;border-radius:8px;font-size:13px}.enlaces a:hover,.sesion a:hover{background:#e5092030;text-decoration:none;color:white}.sesion{display:flex;align-items:center;gap:8px}.usuario{font-size:12px;color:#ffb5bd}.sesion .salir{border:1px solid #e95b6b88}main{width:min(1160px,calc(100% - 32px));margin:28px auto 55px;min-height:65vh}h1,h2,h3{color:#fff}h1{font-size:clamp(27px,4vw,43px);margin:0 0 12px;font-weight:800;letter-spacing:-.8px}h1 span{color:#ff3046}h2{font-size:20px;margin:28px 0 13px}p{line-height:1.65}.hero{position:relative;overflow:hidden;border:1px solid #8d1c2a;border-radius:20px;min-height:315px;padding:42px clamp(22px,5vw,58px);display:flex;align-items:center;background:linear-gradient(90deg,rgba(5,6,10,.98) 0%,rgba(5,6,10,.91) 39%,rgba(5,6,10,.08) 100%),url('aki-banner.png') center 45%/cover;color:white;box-shadow:var(--sombra)}.hero-copy{position:relative;z-index:1;max-width:580px}.hero h1{font-family:'Noto Serif JP',serif;max-width:570px}.hero p{color:#e6dfe0;max-width:500px;margin-bottom:22px}.hero-kicker{color:#ff9eaa;text-transform:uppercase;letter-spacing:2px;font-size:11px;font-weight:800;margin-bottom:12px}.hero-sello{position:absolute;right:8%;bottom:-45px;font-family:serif;font-size:190px;color:#ff26351c;pointer-events:none}.boton-principal,button{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f31b32,#a90018);color:white;border:1px solid #ff6473;border-radius:9px;padding:11px 17px;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 5px 16px #e5092040}.boton-principal:hover,button:hover{background:#fff;color:#a90018;text-decoration:none;transform:translateY(-1px)}.metricas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:22px 0}.metrica{background:linear-gradient(145deg,#191a23,#0d0e14);border:1px solid #64202b;border-left:4px solid var(--rojo);border-radius:14px;padding:19px 21px;box-shadow:var(--sombra);position:relative;overflow:hidden}.metrica:after{content:'侍';position:absolute;right:14px;bottom:-23px;font-family:serif;font-size:76px;color:#ff26351c}.metrica span{display:block;color:#ddd;font-size:13px;font-weight:600}.metrica strong{display:block;color:#fff;font-size:34px;margin-top:6px}.metrica small{color:#ff9eaa;font-size:11px}.panel{background:linear-gradient(145deg,#171821,#0d0e14);border:1px solid #4c2028;border-radius:15px;padding:22px;box-shadow:var(--sombra);margin:18px 0}.atajos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.atajo{border:1px solid #54212b;border-radius:12px;padding:17px;background:linear-gradient(135deg,#21151b,#11131b)}.atajo:hover{border-color:#ff354c;background:#2a1119;text-decoration:none}.atajo strong{display:block;color:#fff;margin-bottom:5px}.atajo span{font-size:13px;color:#c8c1c3}footer{text-align:center;color:#aaa;font-size:12px;padding:22px;border-top:1px solid #76202b;background:#08090e}footer strong{color:#ff5365;letter-spacing:2px}.tabla{overflow-x:auto;border-radius:12px;box-shadow:var(--sombra);margin:12px 0}table{width:100%;border-collapse:collapse;background:#11131b;min-width:540px}th,td{border-bottom:1px solid #38313a;padding:12px 14px;text-align:left;vertical-align:top;color:#eee}th{background:#8f071b;color:white;font-size:12px;letter-spacing:.4px}tr:nth-child(even) td{background:#191820}tr:hover td{background:#2a151c}td.prestado{color:#ffc46b;font-weight:700}td.devuelto{color:#70dfa0;font-weight:700}.formulario{display:grid;gap:14px;max-width:560px;background:#14151e;border:1px solid #54212b;border-radius:15px;padding:22px;box-shadow:var(--sombra)}.formulario label{display:grid;gap:6px;font-size:13px;font-weight:700;color:#eee}input,select,textarea{font:inherit;font-size:15px;padding:11px 12px;border:1px solid #51414a;border-radius:8px;background:#090b11;color:#fff;width:100%}input:focus,select:focus,textarea:focus{outline:3px solid #f52c4555;border-color:var(--rojo)}button.peligro{background:#a71925}.buscador{display:flex;flex-wrap:wrap;gap:9px;margin:15px 0}.buscador input{flex:1;min-width:200px}.error,.ok{border-radius:10px;padding:12px 15px;margin:15px 0}.error{background:#3b1119;border:1px solid #e05a6a;color:#ffb7bf}.ok{background:#10301e;border:1px solid #51b778;color:#a8f0bf}.nota{color:#bbb;font-size:13px}.acciones form{display:inline}.aki-boton{position:fixed;right:22px;bottom:20px;z-index:50;display:flex;align-items:center;gap:9px;border-radius:50px;padding:7px 15px 7px 7px;background:linear-gradient(135deg,#f21c35,#850014);box-shadow:0 8px 25px #000b}.aki-boton img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:2px solid white}.aki-boton span{font-size:13px}.aki-guia{position:fixed;right:22px;bottom:85px;z-index:51;width:min(430px,calc(100vw - 28px));display:flex;gap:12px;align-items:flex-end;background:#101119;border:1px solid #e52a40;border-radius:16px;padding:12px;box-shadow:0 14px 40px #000c}.aki-guia[hidden]{display:none}.aki-guia>img{width:112px;height:150px;object-fit:cover;object-position:top;border-radius:10px;border:1px solid #7c2632}.aki-mensaje{position:relative;flex:1;padding:5px 4px}.aki-mensaje strong{color:#ff6878;font-size:17px}.aki-mensaje p{font-size:13px;color:#eee;margin:8px 0}.cerrar-guia{position:absolute;right:0;top:-4px;padding:1px 8px;border-radius:50%;font-size:18px}.aki-ayudas{display:flex;gap:6px;flex-wrap:wrap}.aki-ayudas a{font-size:11px;border:1px solid #71303b;padding:5px 7px;border-radius:6px;color:#ffb2bb}@media(max-width:760px){.barra{gap:12px}.enlaces{order:3;flex-basis:100%;gap:2px}.enlaces a{padding:8px;font-size:12px}.sesion{margin-left:auto}.metricas{grid-template-columns:1fr}.atajos{grid-template-columns:1fr}.hero{min-height:350px;background-position:65% center;padding:30px 22px}main{width:min(100% - 22px,1160px);margin-top:16px}.panel{padding:15px}.aki-guia>img{width:85px;height:120px}}
+
+/* AKI 2.0 */
+.tema-btn{padding:8px 11px;font-size:12px;background:#24242c;border-color:#6b3942;box-shadow:none}.subtitulo{color:#c9bfc2;margin-top:0}.etiqueta-vencido{display:block;width:max-content;margin-top:5px;padding:3px 7px;border-radius:20px;background:#8d1020;color:#fff;font-size:10px;font-weight:800;letter-spacing:.5px}.catalogo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.material-card{position:relative;overflow:hidden;background:linear-gradient(145deg,#1b1a22,#0d0e14);border:1px solid #61212d;border-radius:14px;padding:20px;box-shadow:var(--sombra)}.material-icono{width:48px;height:48px;border-radius:12px;background:#a80c21;color:white;display:grid;place-items:center;font-size:27px;margin-bottom:13px}.mini-etiqueta{font-size:9px;letter-spacing:1.5px;color:#ff9aaa}.material-card h2{margin:8px 0 15px;font-size:18px}.material-datos{display:flex;gap:18px;color:#c8c0c2;font-size:12px;margin-bottom:12px}.material-datos b{color:#fff;font-size:18px;display:block}.material-card small{color:#aaa}.reportes-resumen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.reportes-resumen article{padding:17px;border:1px solid #57202b;border-radius:12px;background:#15151e}.reportes-resumen span{display:block;color:#c7bfc1;font-size:12px}.reportes-resumen strong{display:block;font-size:30px;margin-top:5px}.reportes-resumen .alerta-card strong{color:#ff6878}.panel-titulo{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.panel-titulo h2{margin:0}.boton-secundario{display:inline-block;border:1px solid #a33b49;border-radius:8px;padding:9px 12px;color:#ffabb5;font-size:12px}.barra-reporte{margin:18px 0}.barra-reporte>div:first-child{display:flex;justify-content:space-between;color:#eee;font-size:13px;margin-bottom:7px}.barra-fondo{height:12px;background:#29242b;border-radius:20px;overflow:hidden}.barra-fondo i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#9d061b,#ff5369)}.tema-claro{background:#f4edf0;color:#21151a}.tema-claro main h1,.tema-claro main h2{color:#29151b}.tema-claro .panel,.tema-claro .metrica,.tema-claro .material-card,.tema-claro .reportes-resumen article{background:#fff;color:#24151a;border-color:#e6aab3}.tema-claro .panel p,.tema-claro .subtitulo,.tema-claro .atajo span{color:#604a50}.tema-claro .metrica span,.tema-claro .metrica strong,.tema-claro .material-card h2,.tema-claro .reportes-resumen strong{color:#26131a}.tema-claro table{background:#fff}.tema-claro td{color:#26131a}.tema-claro tr:nth-child(even) td{background:#fff4f5}.tema-claro .formulario{background:#fff;color:#26131a}.tema-claro .formulario label{color:#26131a}.tema-claro input,.tema-claro select{background:#fff;color:#26131a}.tema-claro .atajo{background:#fff}.tema-claro .atajo strong{color:#26131a}
+@media(max-width:760px){.reportes-resumen{grid-template-columns:repeat(2,minmax(0,1fr))}.tema-btn{order:2}}
+
+
+/* ===== PRÉSTAMOS AKI 3.0: personaje guía visible en toda la aplicación ===== */
+.marca-guia{width:48px;height:48px;object-fit:cover;object-position:top;border-radius:50%;border:2px solid #f33b50;box-shadow:0 0 18px #e5092055}
+.hero-v3{min-height:390px;padding:36px clamp(20px,4vw,48px);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(230px,.85fr);gap:18px;align-items:center;background:radial-gradient(circle at 75% 45%,#6f0719 0,#250710 34%,#09090e 72%);border:1px solid #ed263e}
+.hero-v3:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 42%,#e509201c 70%,transparent);pointer-events:none}
+.hero-v3 .hero-copy{max-width:620px;z-index:2}
+.hero-v3 .hero-personaje{align-self:stretch;min-height:315px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;position:relative;z-index:1}
+.hero-v3 .hero-personaje img{height:340px;width:100%;max-width:360px;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 10px 22px #000b)}
+.hero-v3 .hero-personaje span{font-size:11px;letter-spacing:3px;color:#ff9ba7;font-weight:800;margin-top:-3px}
+.hero-acciones{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.boton-guia-abrir{background:#17121a;border:1px solid #e9485c;color:#ffc1c8;box-shadow:none}
+.hero-frase{margin-top:22px;color:#ff9ba7;font-family:Georgia,serif;font-style:italic;font-size:14px;letter-spacing:.7px}
+.aki-boton{padding:6px 14px 6px 6px;border:2px solid #ff8997}
+.aki-boton img{width:48px;height:48px;object-position:top}
+.aki-guia{border:2px solid #f13b50;background:linear-gradient(145deg,#191018,#090a10);width:min(470px,calc(100vw - 28px))}
+.aki-guia>img{width:132px;height:178px;object-position:top;border:2px solid #d92a40;box-shadow:0 0 16px #e5092033}
+.aki-mensaje strong{font-size:19px}
+@media(max-width:760px){
+ .hero-v3{grid-template-columns:1fr;gap:0;padding:26px 20px}
+ .hero-v3 .hero-personaje{min-height:220px;max-height:260px}
+ .hero-v3 .hero-personaje img{height:235px;max-width:260px}
+ .hero-v3 .hero-copy{order:1}
+ .hero-v3 .hero-personaje{order:2}
+ .marca-guia{width:42px;height:42px}
+}
+
+
+/* AKI 3.1 — nuevo retrato oficial: samurái y dragón bajo el sol rojo */
+.marca-guia{object-position:center 43%}
+.aki-boton img{object-position:center 43%}
+.aki-guia>img{object-fit:cover;object-position:center 43%}
+.hero-v3 .hero-personaje img{object-fit:contain;object-position:center center}
+
+
+/* ===== PRESDRAGON V2.0 · MÓDULOS AÑADIDOS A AKI ===== */
+.modulos-tabs{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}
+.modulos-tabs a{padding:10px 15px;border:1px solid var(--borde,#705d4a);border-radius:12px;text-decoration:none;color:inherit}
+.modulos-tabs a.activo{background:#8e2630;color:#fff;border-color:#8e2630}
+.fila-modulo{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px;border-bottom:1px solid #8e7a6538}
+.fila-modulo p{margin:5px 0}
+.permiso{display:inline-flex!important;align-items:center;gap:7px;margin:7px 12px 7px 0}
+.permiso input{width:auto!important}
+.qr-code{display:flex;justify-content:center;min-height:145px;padding:10px;background:#fff;border-radius:12px;margin:12px auto;max-width:165px}
+.credencial-publica{width:min(480px,90%);margin:8vh auto;padding:32px;border:1px solid #b58d4e;border-radius:22px;background:#211a18;color:#f8eddb;text-align:center;box-shadow:0 20px 55px #0005}
+.credencial-publica h1{color:#e6c27f}
+.credencial-publica p{padding:12px;border-bottom:1px solid #ffffff24}
+.aki-chat-form{margin-top:15px;padding-top:12px;border-top:1px solid #ffffff25}
+.aki-chat-form label{display:block;font-weight:700;margin-bottom:7px}
+.aki-chat-form>div{display:flex;gap:7px}
+.aki-chat-form input{min-width:0;flex:1;padding:10px;border-radius:9px;border:1px solid #9c826b;background:#fff;color:#241b18}
+.aki-chat-form button{border:0;border-radius:9px;padding:10px 14px;background:#9b2933;color:#fff;cursor:pointer}
+.aki-respuesta{padding:11px;border-radius:10px;background:#a37a3420;line-height:1.5}
+@media(max-width:650px){.fila-modulo{align-items:flex-start;flex-direction:column}.modulos-tabs a{flex:1 1 auto;text-align:center}.tabla{overflow-x:auto}}
+
+.campo-clave{display:flex;gap:8px;align-items:center}.campo-clave input{flex:1;min-width:0}.campo-clave button{white-space:nowrap}
+
+.aki-inactivo{position:fixed;inset:0;z-index:10020;display:grid;place-items:center;background:#080609cc;padding:20px}
+.aki-inactivo[hidden]{display:none}
+.aki-inactivo section{width:min(440px,100%);padding:26px;border:1px solid #b58d4e;border-radius:18px;background:#211a18;color:#f8eddb;text-align:center;box-shadow:0 20px 70px #0008}
+.aki-inactivo h2{color:#e6c27f}
+
+.grafica-pastel-wrap{display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.grafica-pastel{width:190px;height:190px;flex:0 0 190px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
+.punto-pastel{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px}
+
+/* ===== PRESDRAGON 4.1 · Interacciones con los cuatro memes ===== */
+.aki-modal{position:fixed;inset:0;z-index:10020;display:grid;place-items:center;padding:18px;background:#050409df;backdrop-filter:blur(5px)}
+.aki-modal[hidden]{display:none}
+.aki-modal-contenido{position:relative;width:min(440px,100%);padding:24px;border:1px solid #f04b62;border-radius:18px;background:linear-gradient(145deg,#21131b,#090a10);color:#fff;text-align:center;box-shadow:0 24px 80px #000b}
+.aki-modal-contenido>img{display:block;width:min(100%,300px);max-height:330px;object-fit:contain;margin:0 auto 15px;border-radius:8px}
+.aki-modal-contenido h2{margin:8px 0;color:#ff9eaa}
+.aki-modal-contenido p{line-height:1.5}
+.aki-modal-cerrar{position:absolute;right:9px;top:7px;border:0;background:transparent;color:#fff;font-size:29px;cursor:pointer}
+.aki-modal-contenido button:not(.aki-modal-cerrar){border:0;border-radius:9px;padding:11px 17px;background:#e50920;color:white;font-weight:700;cursor:pointer}
+.aki-inactivo section>img{width:min(190px,70%);height:180px;object-fit:contain;border-radius:10px;margin:0 auto 10px;display:block}
+.aki-inactivo section h2{margin:8px 0;color:#ff9eaa}
+.aki-inactivo section button{border:0;border-radius:9px;padding:11px 17px;background:#e50920;color:#fff;font-weight:700;cursor:pointer}
+.aki-boton{z-index:10001}
+.aki-guia{z-index:10002}
+.aki-logros-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-top:18px}
+.aki-logro{padding:18px 12px;text-align:center;border:1px solid #67404a;border-radius:14px;background:#17131b}
+.aki-logro h3{margin:8px 0 4px;color:#ffd2d8;font-size:16px}
+.aki-logro p{margin:5px 0;color:#ddd}
+.aki-logro small{color:#bbaeb3}
+.aki-medalla{width:76px;height:76px;border:2px solid #d6a84e;border-radius:50%;font-size:38px;cursor:pointer;background:radial-gradient(circle,#ffe6a0,#b8791b);box-shadow:0 0 22px #e8b54b55}
+.aki-medalla.bloqueada{filter:grayscale(1);opacity:.55;cursor:not-allowed;background:#777}
+.aki-medalla.desbloqueada:hover{transform:translateY(-3px) scale(1.04)}
+.aki-progreso-logros{margin-top:18px;padding:12px;border-radius:10px;background:#9e25331c}
+.aki-premio{width:min(480px,100%)}
+.aki-premio>img{width:min(100%,370px);max-height:390px}
+@media(max-width:600px){.aki-modal-contenido{padding:22px 16px}.aki-logros-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}

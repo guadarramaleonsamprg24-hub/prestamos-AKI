@@ -1,0 +1,5 @@
+En esta carpeta PHP escribe errores.log cuando algo falla.
+En produccion es la unica forma de saber que paso.
+Si la carpeta logs no existe, PHP no puede crear el archivo.
+Abre errores.log con el Bloc de notas: cada linea trae fecha, hora,
+tipo de error, archivo y numero de linea.

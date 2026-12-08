@@ -1,0 +1,132 @@
+PRÉSTAMOS AKI 3.1 — INSTALACIÓN Y ACTUALIZACIÓN
+
+A) COPIAR LA APLICACIÓN
+1. Descomprime el ZIP.
+2. Copia la carpeta interna Prestamos_AKI directamente en C:\xampp\htdocs\.
+   La ruta final debe ser C:\xampp\htdocs\Prestamos_AKI\index.php
+   No debe quedar Prestamos_AKI\Prestamos_AKI\index.php.
+3. En XAMPP inicia Apache y MySQL.
+
+B) BASE DE DATOS
+IMPORTANTE: no borres la base prestamos ni la vuelvas a crear si ya contiene tus registros.
+
+Si ya tenías la versión anterior y la tabla prestamos contiene las columnas alumno y grupo:
+1. En phpMyAdmin abre la base prestamos.
+2. Importa sql/alumnos.sql SOLO si la tabla alumnos todavía no existe.
+3. Importa sql/migracion_1_expandir.sql para relacionar los préstamos existentes con la matrícula.
+4. Antes de continuar, en la pestaña SQL ejecuta:
+   SELECT id, alumno FROM prestamos WHERE matricula IS NULL;
+   Si aparecen filas, revisa/crea esos alumnos y completa sus matrículas antes del siguiente paso.
+5. Cuando la consulta anterior no devuelva filas, importa sql/migracion_2_cerrar.sql.
+6. Si la tabla usuarios no existe, importa sql/usuarios.sql.
+
+Si es una instalación NUEVA y la base está vacía:
+1. Importa sql/estructura.sql.
+2. Importa sql/alumnos.sql.
+3. Importa sql/migracion_1_expandir.sql.
+4. Si SELECT id, alumno FROM prestamos WHERE matricula IS NULL; no devuelve filas, importa sql/migracion_2_cerrar.sql.
+5. Importa sql/usuarios.sql.
+
+C) ACTIVAR LAS MEJORAS 2.0
+1. En phpMyAdmin selecciona la base prestamos.
+2. Abre Importar y selecciona sql/v2_mejoras.sql.
+3. Ejecuta esa migración UNA SOLA VEZ. Crea la tabla complementaria de fechas límite y asigna siete días a los préstamos anteriores. No borra las tablas ni los registros originales.
+4. Abre http://localhost/Prestamos_AKI/ .
+
+MEJORAS INCLUIDAS EN AKI 3.0
+- Nuevo personaje samurái enviado por el usuario, visible en el inicio, menú y asistente flotante.\n- Guía AKI con consejos contextuales y accesos rápidos.
+- Panel con métricas de préstamos, alumnos, materiales y vencidos.
+- Catálogo visual calculado desde los materiales del historial.
+- Fecha límite al registrar un préstamo.
+- Detección de vencidos y filtros por estado.
+- Búsqueda por material, alumno o matrícula.
+- Reportes con barras de materiales más solicitados.
+- Exportación CSV compatible con Excel.
+- Diseño adaptable a celular/tablet.
+- Alternancia entre tema oscuro y claro.
+
+NOTAS
+- El catálogo muestra materiales que aparecen en préstamos; no controla existencias físicas ni stock.
+- La versión 2.0 no incluye lectura QR; para implementarla correctamente se necesita asignar un código único a cada ejemplar físico.
+- Usuario inicial del archivo usuarios.sql: admin. La contraseña configurada en ese archivo es admin123. Si ya tienes usuarios propios, no importes de nuevo usuarios.sql.
+
+\nACTUALIZACIÓN VISUAL 3.0
+- Esta versión incluye la imagen nueva de AKI en aki-guia.png.
+- La imagen aparece en el panel de inicio, el menú superior y el botón/asistente de ayuda.
+- Se actualizó la versión de estilos a 3.0 para evitar que el navegador reutilice el CSS anterior.
+- Si ves el diseño anterior, presiona Ctrl + F5 después de copiar los archivos.
+
+\nACTUALIZACIÓN DEL BOT AKI 3.1
+- Se reemplazó el retrato anterior por la imagen exacta "Samurái y dragón bajo el sol rojo" enviada por el usuario.
+- El nuevo retrato se utiliza en el botón flotante, la ventana del asistente, el menú y la portada.
+- El archivo del personaje es aki-guia.webp.
+- La hoja de estilos y la imagen usan versión 3.1 para evitar caché antigua. Si no ves el cambio, presiona Ctrl + F5.
+
+
+ACTUALIZACIÓN PRESDRAGON V2.0 · AKI 4.0
+======================================
+IMPORTANTE: antes de actualizar, haz una copia manual de la carpeta Prestamos_AKI y de la base de datos prestamos.
+
+1. Copia la carpeta Prestamos_AKI actualizada a C:\xampp\htdocs\Prestamos_AKI.
+2. Abre phpMyAdmin y selecciona la base de datos prestamos.
+3. Importa UNA SOLA VEZ el archivo sql/presdragon_v2_aki.sql.
+4. No elimines ni recrees las tablas originales. La migración amplía la matrícula para admitir el formato PRS-AAAA-0001 y crea tablas complementarias.
+5. Abre http://localhost/Prestamos_AKI/ y presiona Ctrl + F5.
+6. Entra a Módulos V2 > Inventario y registra las existencias físicas reales. Los materiales importados desde el historial empiezan con existencias 0 porque el historial no permite conocer cuántas unidades físicas existen.
+7. Revisa Módulos V2 > Usuarios. Las cuentas existentes reciben permisos completos al migrar; crea usuarios nuevos y asigna permisos personalizados.
+8. Prueba un préstamo de un alumno ya registrado y otro préstamo de prueba para un alumno nuevo (matrícula automática PRS-AAAA-0001).
+
+FUNCIONES INTEGRADAS
+- Inventario con existencias, disponibilidad y alertas de mínimo.
+- Bloqueo de materiales dañados, incompletos o con mantenimiento abierto.
+- Matrícula automática al primer préstamo cuando se captura nombre y grupo.
+- Credencial QR individual mediante token aleatorio.
+- Comprobante individual imprimible o guardable como PDF.
+- Bitácora de operaciones y respaldos SQL previos a cambios importantes.
+- Órdenes de mantenimiento.
+- Usuarios con permisos por módulo.
+- Estadísticas por semestre y año, gráficas de barras y pastel, y logros por hitos.
+- Filtros avanzados por texto, estado y grupo; selección de grupos con especialidad, turno y periodo.
+- AKI interactivo: abre el botón flotante y escribe una pregunta para recibir orientación; el sistema muestra una alerta tras tres minutos de inactividad.
+
+NOTAS IMPORTANTES
+- El asistente AKI responde mediante una base local de preguntas frecuentes y detección de palabras clave; no es un modelo de IA conectado a Internet. Si no reconoce la pregunta, pedirá reformularla.
+- Para generar los QR, la página carga QRCode.js desde CDN y requiere conexión a Internet.
+- Los respaldos se guardan en Prestamos_AKI/respaldos. Conserva copias fuera de la computadora.
+- Los materiales históricos se importan con existencias 0: registra los números reales antes de usar el control de disponibilidad.
+- La matrícula automática PRS-AAAA-0001 se asigna solo a alumnos nuevos registrados desde Nuevo préstamo. Las matrículas escolares existentes se conservan.
+
+ACTUALIZACIÓN INTERACTIVA 4.1 · MEMES, ASISTENTE Y LOGROS
+=======================================================
+Se añadieron cuatro imágenes recortadas de la cuadrícula entregada y estas rutas:
+- img/perro-error.jpg       → error al ingresar usuario/contraseña incorrectos (login.php).
+- img/kirby-inactividad.jpg → aviso de inactividad a los 180 segundos (pie.php).
+- img/snoopy-asistente.jpg  → botón flotante y ventana del asistente (pie.php).
+- img/broma-logro.jpg       → premio sorpresa de las medallas (gestion.php?tab=logros).
+
+No necesitas cambiar rutas: los cuatro archivos ya están dentro de la carpeta img/.
+Para personalizar las imágenes, reemplaza cada archivo conservando exactamente su nombre,
+o modifica el src correspondiente en login.php, pie.php o gestion.php.
+
+La sección Logros usa el total de préstamos ya registrados (no requiere migración SQL).
+Las medallas se desbloquean con 1, 10, 100 y 500 préstamos. Al pulsar una medalla
+obtenida aparece el mensaje «Te has ganado...» con la cuarta imagen.
+
+La alerta de inactividad aparece tras 180000 milisegundos sin clic, teclado, movimiento
+del mouse, toque o desplazamiento. El aviso queda visible aunque haya movimiento accidental; solo el botón «Reanudar sesión» lo cierra y reinicia el contador del navegador. La alerta es visual del lado del navegador: no invalida por sí sola la sesión PHP en el servidor.
+
+El asistente conserva la base local de respuestas guiadas de AKI; no requiere API ni
+servicio externo. El aviso de contraseña incorrecta se genera después de que PHP
+valida la contraseña en el servidor.
+
+Actualización de estilos: estilos.css?v=4.1.1. Después de reemplazar archivos, usa Ctrl+F5.
+No se requiere importar ninguna migración nueva ni borrar la base de datos existente.
+
+
+CORRECCIONES DE ESTABILIDAD 4.1.1
+================================
+- El aviso de inactividad ya no se oculta al mover el mouse o hacer clic mientras está abierto.
+- «Reanudar sesión» cierra el aviso y reinicia los 180 segundos sin recargar la página.
+- El aviso de inactividad queda por encima del asistente flotante.
+- Se actualizó la versión visible a 4.1.1 y la versión de caché CSS.
+- La sección de logros se calcula de forma global con el total de préstamos de la plataforma, no por cuenta individual.
